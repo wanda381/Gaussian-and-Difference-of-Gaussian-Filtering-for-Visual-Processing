@@ -1,5 +1,3 @@
-
-
 clear
 %% Task 1
 
